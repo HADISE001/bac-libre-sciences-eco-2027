@@ -1,6 +1,5 @@
 # Keep public repository free of third-party binary PDFs and personal files.
 # Remove '**/*.pdf' below only if this is a PRIVATE personal backup repo.
-**/*.pdf
 00-admin/personal-*
 .DS_Store
 Thumbs.db
